@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>ISL Landmark Data Collector</title>
+    <link rel="stylesheet" href="collect.css" />
+</head>
+<body>
+
+<h1>ISL Data Collection Tool</h1>
+
+<div class="container">
+    <video id="camera" autoplay playsinline></video>
+    <canvas id="canvas"></canvas>
+</div>
+
+<div class="controls">
+    <label>Gesture Label:</label>
+    <input id="labelInput" placeholder="Example: A">
+    <button id="startBtn">Start Collecting</button>
+    <button id="stopBtn">Stop</button>
+    <button id="downloadBtn">Download Data</button>
+</div>
+
+<p id="status">Waiting…</p>
+
+<!-- MediaPipe -->
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+
+<script src="collect.js"></script>
+
+</body>
+</html>

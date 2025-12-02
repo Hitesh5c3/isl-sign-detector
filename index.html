@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ISL Sign Detector</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>ISL Sign Detector</h1>
+
+  <div class="container">
+    <video id="camera" autoplay playsinline muted></video>
+    <canvas id="canvas"></canvas>
+  </div>
+
+  <div id="info">
+    <div id="handsStatus">Camera: <span id="cameraStatus">initializing…</span></div>
+    <div id="detectionStatus">Detection: <span id="detectionText">—</span></div>
+    <div id="predictionStatus">Prediction: <span id="predictionText">Model not loaded</span></div>
+  </div>
+
+  <!-- MediaPipe -->
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+
+  <!-- TensorFlow.js + Landmark Prediction -->
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+  <script src="predict_landmarks.js"></script>
+
+  <!-- App logic -->
+  <script src="app.js"></script>
+</body>
+</html>

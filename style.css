@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f3f3;
+  padding: 22px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 30px;
+  margin-bottom: 14px;
+}
+
+.container {
+  position: relative;
+  display: inline-block;
+}
+
+#camera {
+  width: 640px;
+  height: 480px;
+  border-radius: 8px;
+  border: 3px solid #000;
+  background: #000;
+}
+
+#canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 640px;
+  height: 480px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+#info {
+  margin-top: 16px;
+  display: inline-block;
+  text-align: left;
+  background: rgba(0,0,0,0.75);
+  color: #00ffea;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+#info div {
+  margin: 6px 0;
+}
+
+#predictionText {
+  font-size: 20px;
+  color: #ffeb3b;
+  text-shadow: 1px 1px 3px black;
+}
